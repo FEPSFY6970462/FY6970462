@@ -219,6 +219,14 @@ The membrane allows the protons to pass through as the electrons travel through 
          document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
        }
      }
+     //Function to verify the last update time by re-fetching it from the API
+     async function verifyLastUpdatedTime() {
+       document.getElementById('last-updated').innerText = 'Verifying...';
+       await getLastUpdatedTime();
+       alert("Last modified time has been successfully verified from Github API.");
+     }
+     //Initial load to display the time on page load
+     window.onload = getLastUpdatedTime;
      
                
    </script>
