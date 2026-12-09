@@ -231,3 +231,40 @@ The membrane allows the protons to pass through as the electrons travel through 
                
    </script>
      
+
+//Word Count/////
+
+   <!--Placeholder for total word count-->
+   <p id="totalWordCount"></p>
+
+   <hr>
+
+   <script>
+     //Function to calculate and display word count for a specified section
+     function displayWordCount(sectionId, outputId) {
+       //Get the text content from the specified section
+       const text = document.getElementById(sectionId).textContent;
+
+       //Split text into words based on spaces and filter out any empty strings
+       const wordArray = text.trim().split(/\s+/);
+
+       //Count the words
+       const wordCount = wordArray.length;
+
+       //Return the word count for summing purposes
+       return wordCount;
+     }
+
+     //Function to calaculate and display total word count from selected sections
+     function displayTotalWordCount() {
+       //Calculate word count for each section and accumulate the total
+       const AbstractCount = displayWordCount("Abstract");
+       const IntroductionCount = displayWorldCount("Introduction")
+         const How do Hydrogen Fuel Cells Work?Count = displayWordCount("How do Hydrogen Fuel Cells Work?");
+         const Developing More Efficient CatalystsCount = displayWordCount("Developing More Efficient Catalysts");
+       const Improving Membrane Materials = displayWordCount("Improving Membrane Materials");
+
+
+
+       
+   </script>
