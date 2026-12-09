@@ -81,8 +81,7 @@
  <body style="background-color:#FFFFFF;margin-left:50px;">
    <hr>
    <h3 id="Abstract">Abstract</h3>
-   <p class="ex1" id="Abstract">
-     
+   <p id="Abstract_InText">
 Hydrogen Fuel cells are a viable source of technology that is used to produce electricity whilst releasing the minimal amount of emissions. 
        However the high manufacturing costs compared to its efficiency prevent widespread adoption.
        The usage of Chemical Engineering allows us to overcome these challenges through the development of improved catalysts, membranes and operating conditions.
@@ -258,8 +257,8 @@ The membrane allows the protons to pass through as the electrons travel through 
      //Function to calaculate and display total word count from selected sections
      function displayTotalWordCount() {
        //Calculate word count for each section and accumulate the total
-       const AbstractCount = displayWordCount("Abstract");
-       const IntroductionCount = displayWorldCount("Introduction")
+       const AbstractCount = displayWordCount("Abstract_InText");
+       const IntroductionCount = displayWorldCount("Introduction");
          const HowdoHydrogenFuelCellsWorkCount = displayWordCount("How do Hydrogen Fuel Cells Work?");
          const DevelopingMoreEfficientCatalystsCount = displayWordCount("Developing More Efficient Catalysts");
        const ImprovingMembraneMaterials = displayWordCount("Improving Membrane Materials");
