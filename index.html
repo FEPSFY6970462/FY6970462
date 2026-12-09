@@ -217,7 +217,7 @@ The membrane allows the protons to pass through as the electrons travel through 
            const lastCommitDate = new Date(commits[0].commit.committer.date);
 
            //Displaying the time on load
-           document.getElementById('last-updated').innerText = 'Last Modified Time: ${lastCommitDate.toLocaleString()}';
+           document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
          } else { 
            document.getElementById('last-updated').innerText = 'No commits found in the repository.';
          }
@@ -239,7 +239,7 @@ The membrane allows the protons to pass through as the electrons travel through 
    </script>
      
 
-//Word Count/////
+<---Word Count--->
 
    <!--Placeholder for total word count-->
    <p id="totalWordCount"></p>
@@ -267,15 +267,15 @@ The membrane allows the protons to pass through as the electrons travel through 
        //Calculate word count for each section and accumulate the total
        const AbstractCount = displayWordCount("Abstract");
        const IntroductionCount = displayWordCount("Introduction");
-         const HowdoHydrogenFuelCellsWorkCount = displayWordCount("How do Hydrogen Fuel Cells Work?");
-         const DevelopingMoreEfficientCatalystsCount = displayWordCount("Developing More Efficient Catalysts");
-       const ImprovingMembraneMaterials = displayWordCount("Improving Membrane Materials");
+         const HowdoHydrogenFuelCellsWorkCount = displayWordCount("HowdoHydrogenFuelCellsWork?");
+         const DevelopingMoreEfficientCatalystsCount = displayWordCount("DevelopingMoreEfficientCatalysts");
+       const ImprovingMembraneMaterials = displayWordCount("ImprovingMembraneMaterials");
 
        //Calculate the sum of all selected sections
-       const totalWordCount = AbstractCount + IntroductionCount + HowdoHydrogenFuelCellsWork? + DevelopingMoreEfficientCatalystsCount + ImprovingMembraneMaterials;
+       const totalWordCount = AbstractCount + IntroductionCount + HowdoHydrogenFuelCellsWork + DevelopingMoreEfficientCatalystsCount + ImprovingMembraneMaterials;
 
        //Display the total word count
-       document.getElementById("totalWordCount").innerText = 'Total word count: ${totalWordCount}';
+       document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
      }
 
      //Run the function for specific sections and display total word count when the page 
