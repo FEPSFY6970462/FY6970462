@@ -166,7 +166,7 @@ The membrane allows the protons to pass through as the electrons travel through 
    <h3 id="References">References</h3
    <p class="ex1">
 
-     '<a href="https://www.grz-technologies.com/knowledge_center/hydrogen-combustion-2">GRZ Technologies (n.d.) Hydrogen Combustion</a>a>'
+     <a href="https://www.grz-technologies.com/knowledge_center/hydrogen-combustion-2">GRZ Technologies (n.d.) Hydrogen Combustion</a>a>
    
    
    
@@ -174,4 +174,49 @@ The membrane allows the protons to pass through as the electrons travel through 
    
    
    </p>
-   
+
+
+
+   ///////this is for time stamp/////
+
+   <div id="last-updated">Loading last update time...</div>
+
+   <!--Verify Button-->
+   <button onclick="verifyLastUpdatedTime()"style="display: blovk; margin: 10px auto; padding: 8px 16px;">
+     </button>
+
+   <script>
+     async function getLastUpdatedTime() {
+       const username = 'FEPSFY6970462';
+       const repo = 'FY6970462';
+
+       const url = 'https://api.github.com/repos/${username}/${repo}/commits';
+
+       try {
+         const response = await fetch(url, {
+           method: 'GET',
+           headers: {
+             'Accept':'application/vnd.github.v3+json',
+           }
+         });
+         if (!response.ok) {
+           throw new Error('Error fetching data: ${response.status} - $(response.statusText}');
+         }
+         const commits = await response.json();
+         if (commits && commits.length > 0) {
+           const lastCommitDate = new Date(commits[0].commit.commiter.date);
+
+           //Displaying the time on load
+           document.getElementById('last-updated').innerText = 'Last Modified Time: ${lastCommitDate.toLocaleString()}';
+         } else { 
+           document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+         }
+       } catch (error) {
+         console.error('Error fetching the last updated time:', error);
+         document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
+       }
+     }
+     
+               
+   </script>
+     
