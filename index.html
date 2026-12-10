@@ -67,7 +67,11 @@
          <tr>
       <td><a href="#ImprovingMembraneMaterials">Improving Membrane Materials</a></td>
     </tr>
+<tr>
+      <td><a href="#OptimisingOperatingConditions">Optimising Operating Conditions</a></td>
+    </tr>
 
+      
     <tr>
       <td><a href="#References">References</a></td>
     </tr>
@@ -162,6 +166,19 @@ The membrane allows the protons to pass through as the electrons travel through 
 
  </p>
 
+ <hr>
+   <h3 id="OptimisingOperatingConditions">Optimising Operating Conditions</h3>
+   <p>
+Chemical engineering also includes controlling and maintaining the conditions for reactions to occur.
+     Temperature, pressure and gas flow can greatly impact fuel cells performance, such as excessive temperature can potentially cause dehydration and damage the membrane. 
+     In addition increasing pressure can improve the reactants availability but compressing gas will require more energy. 
+     Chemical engineers must balance these factors to maximise the overall electrical output while minimising energy consumptions.
+
+     </p>
+
+
+
+   
 
 <hr>
    
@@ -274,9 +291,11 @@ let element = document.getElementById(sectionId).nextElementSibling;
          const HowdoHydrogenFuelCellsWorkCount = displayWordCount("HowdoHydrogenFuelCellsWork");
          const DevelopingMoreEfficientCatalystsCount = displayWordCount("DevelopingMoreEfficientCatalysts");
        const ImprovingMembraneMaterialsCount = displayWordCount("ImprovingMembraneMaterials");
+       const OptimisingOperatingConditionsCount = displayWordCount("OptimisingOperatingConditions");
+
 
        //Calculate the sum of all selected sections
-       const totalWordCount = AbstractCount + IntroductionCount + HowdoHydrogenFuelCellsWorkCount + DevelopingMoreEfficientCatalystsCount + ImprovingMembraneMaterialsCount;
+       const totalWordCount = AbstractCount + IntroductionCount + HowdoHydrogenFuelCellsWorkCount + DevelopingMoreEfficientCatalystsCount + ImprovingMembraneMaterialsCount + OptimisingOperatingConditionsCount;
 
        //Display the total word count
        document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
